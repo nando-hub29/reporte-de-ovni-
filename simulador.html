@@ -1,0 +1,18 @@
+<main>
+    <h1>Simulador de Clasificación</h1>
+    <img src="img/ovni-ejemplo.svg" alt="Avistamiento de fenómeno aéreo" width="500" style="display:block;margin:0.75rem 0;border-radius:8px;" />
+    <form id="form-ovni">
+        <label>Nombre del reporte:</label>
+        <input type="text" id="nombre" required placeholder="Ej: Incidente A-51">
+        
+        <fieldset>
+            <legend>Evidencias encontradas:</legend>
+            <label><input type="checkbox" id="video" value="3"> Video (3 pts)</label>
+            <label><input type="checkbox" id="radar" value="4"> Radar (4 pts)</label>
+        </fieldset>
+        
+        <button type="submit">Calcular Nivel de Confiabilidad</button>
+    </form>
+    <div id="resultado"></div>
+</main>
+<script src="js/simulador.js"></script>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">">
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>Clasificador Web de Evidencias OVNI</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="simulador.html">Simulador</a></li>
+                <li><a href="archivos.html">Archivos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <header>
+        <div class="header-inner">
+          <span class="header-icon">🛸</span>
+          <div>
+            <h1>Clasificador de Evidencias OVNI</h1>
+            <p class="tagline">Sistema de análisis de Fenómenos Aéreos No Identificados</p>
+          </div>
+        </div>
+      </header>
+    
+      <nav>
+        <ul>
+          <li><a href="#formulario">Registrar Evidencia</a></li>
+          <li><a href="#resultado">Resultado</a></li>
+          <li><a href="https://www.war.gov/ufo/?releaseDate=Release+02" target="_blank" rel="noopener">Archivos Desclasificados ↗</a></li>
+        </ul>
+      </nav>
+    
+      <main>
+        <section id="formulario">
+          <h2>Ingreso de Evidencia</h2>
+    
+          <div class="form-wrapper">
+            <div class="form-group">
+              <label for="nombreReporte">Nombre del Reporte *</label>
+              <input type="text" id="nombreReporte" placeholder="Ej: Caso Roswell 2024" />
+            </div>
+    
+            <div class="form-group">
+              <label for="lugar">Lugar del Avistamiento *</label>
+              <input type="text" id="lugar" placeholder="Ej: Desierto de Atacama, Chile" />
+            </div>
+    
+            <div class="form-group">
+              <label for="testigos">Cantidad de Testigos *</label>
+              <input type="number" id="testigos" min="0" placeholder="Ej: 5" />
+            </div>
+    
+            <!-- Video -->
+            <div class="form-group radio-group">
+              <span class="label-text">¿Existe video? <span class="badge">+3 pts</span></span>
+              <div class="options">
+                <label><input type="radio" name="video" value="si" /> Sí</label>
+                <label><input type="radio" name="video" value="no" checked /> No</label>
+              </div>
+            </div>
+    
+            <!-- Imagen -->
+            <div class="form-group radio-group">
+              <span class="label-text">¿Existe imagen? <span class="badge">+2 pts</span></span>
+              <div class="options">
+                <label><input type="radio" name="imagen" value="si" /> Sí</label>
+                <label><input type="radio" name="imagen" value="no" checked /> No</label>
+              </div>
+            </div>
+    
+            <!-- Radar -->
+            <div class="form-group radio-group">
+              <span class="label-text">¿Fue detectado por radar? <span class="badge">+4 pts</span></span>
+              <div class="options">
+                <label><input type="radio" name="radar" value="si" /> Sí</label>
+                <label><input type="radio" name="radar" value="no" checked /> No</label>
+              </div>
+            </div>
+    
+            <!-- Explicación científica -->
+            <div class="form-group radio-group">
+              <span class="label-text">¿Hay explicación científica probable? <span class="badge red">-3 pts</span></span>
+              <div class="options">
+                <label><input type="radio" name="explicacion" value="si" /> Sí</label>
+                <label><input type="radio" name="explicacion" value="no" checked /> No</label>
+              </div>
+            </div>
+    
+            <div class="form-group">
+              <label for="descripcion">Descripción breve</label>
+              <textarea id="descripcion" rows="4" placeholder="Describe brevemente el avistamiento..."></textarea>
+            </div>
+    
+            <div class="btn-group">
+              <button type="button" id="btnClasificar" onclick="clasificar()">🔍 Clasificar Evidencia</button>
+              <button type="button" id="btnReiniciar" onclick="reiniciar()">↺ Reiniciar</button>
+            </div>
+          </div>
+        </section>
+    
+        <section id="resultado">
+          <h2>Resultado de Clasificación</h2>
+          <div id="resultadoBox" class="resultado-placeholder">
+            <p>Completa el formulario y presiona <strong>Clasificar Evidencia</strong> para ver el resultado aquí.</p>
+          </div>
+        </section>
+      </main>
+    
+      <footer>
+        <p>Clasificador Web de Evidencias OVNI &copy; 2024 &mdash; Proyecto para Programación Web I</p>
+        <p>Fuente de referencia: <a href="https://www.war.gov/ufo/?releaseDate=Release+02" target="_blank" rel="noopener">Archivos OVNI Desclasificados</a></p>
+      </footer>
+    
+      <script src="js/script.js"></script>
+
+    <footer><p>&copy; 2026 - Departamento de Análisis UAP</p></footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
